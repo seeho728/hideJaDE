@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "JaDE Salary Hider",
+  "version": "1.0",
+  "description": "JaDE 인사 시스템의 급여 항목을 숨기는 확장 프로그램입니다.",
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://hr.@changeme.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
